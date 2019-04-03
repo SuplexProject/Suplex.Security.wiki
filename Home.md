@@ -40,7 +40,7 @@ Download the latest release of <a href="https://github.com/SuplexProject/Suplex.
 
 - Example of editing a Suplex FileStore.
 
-[![Editing a Suplex FileStore](https://img.youtube.com/vi/FimK9o6e7l0/0.jpg)](https://www.youtube.com/embed/FimK9o6e7l0)
+[![Editing a Suplex FileStore](https://img.youtube.com/vi/FimK9o6e7l0/0.jpg)](https://www.youtube.com/watch?v=FimK9o6e7l0)
 
 #### 2. Use the Suplex FileStore in an App
 
