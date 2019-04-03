@@ -18,7 +18,7 @@ A high-level overview of the construction is as follows: the main application is
 
 This sample assumes you're familiar with C#, YAML, using the Suplex WPF UI, and and Suplex's philosophical approach to RBAC management.  If you need more information on these topics, visit the links below.
 
-- [About Suplex](suplex/ "About Suplex")
+- [About Suplex](About-Suplex,-Best-Practice "About Suplex")
 - <a href="https://www.youtube.com/watch?v=FimK9o6e7l0" target="_blank">Suplex WPF UI Overview</a>
 - <a href="https://yaml.org/" target="_blank">Official YAML website</a>
 
