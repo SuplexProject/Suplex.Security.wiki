@@ -36,7 +36,7 @@ The real problem doesn't come until later, when an anomalous Role request comes 
 - **Option 2**: Program a new Role ('Interlopers') that properly defines the new Right ('Mixup').  This requires code maintenance, regression testing, documentation, and more.
 - **Both options** make us sad because we either grant too much privilege or have weird RBAC code, and we can predict it's only going to get worse, which makes us sadder still.
 
-![Traditional RBAC](img/trad_rbac.png "Traditional RBAC")
+![Traditional RBAC](https://suplex.readthedocs.io/en/latest/img/trad_rbac.png "Traditional RBAC")
 
 ## Suplex RBAC: Hierarchical, Inherited ACLs & Nested Security Principals
 
@@ -52,7 +52,7 @@ Getting right to it:
 
 The diagram below shows a sample implementation, and following are the various elements, decomposed and explained.
 
-![Suplex RBAC](img/suplex_rbac.png "Suplex RBAC")
+![Suplex RBAC](https://suplex.readthedocs.io/en/latest/img/suplex_rbac.png "Suplex RBAC")
 
 #### Example Code: Evaluate Security
 
@@ -208,7 +208,7 @@ To better understand inheritance, consider the following diagram, taking a simpl
 - The 'RecordRight.Insert | Update' permission propagates from SecureObject0 to SecureObject1, but does not further propagate to SecureObject2 as SecureObject2 specifically blocks inheritance. 
 
 <p align="center">
-<img src="../img/secobj_hier.png" width="65%">
+<img src="https://suplex.readthedocs.io/en/latest/img/secobj_hier.png" width="65%">
 </p>
 
 ### More on Inheritance and Allows, Denies
