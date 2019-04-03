@@ -12,7 +12,7 @@ The intent of Suplex is:
 
 ### Learn More
 
-Read about [using Suplex and best practices](Suplex-Best-Practice "About Suplex"), check out the [code and find downloads](https://github.com/suplexproject "Suplex on GitHub") on GitHub, or if tl;dr, jump in to the QuickStart below.  A deep-dive on the SampleApp from the QuickStart can be found [here](sampleapp/ "SampleApp Deep-Dive").
+Read about [using Suplex and best practices](Suplex-Best-Practice "About Suplex"), check out the [code and find downloads](https://github.com/suplexproject "Suplex on GitHub") on GitHub, or if tl;dr, jump in to the QuickStart below.  A deep-dive on the SampleApp from the QuickStart can be found [here](Deep-Dive-on-SampleApp "SampleApp Deep-Dive").
 
 ## QuickStart
 
