@@ -38,11 +38,9 @@ Download the latest release of <a href="https://github.com/SuplexProject/Suplex.
 
 - Once you're finished creating Security Principals and Secure Objects, save your work to a file - click the _Save Suplex File Store_ icon from the toolbar.
 
-<!-- 2980B9 -->
-- <details style="cursor: hand;"><summary><font style="background-color:#BBD7E9;">Click here</font> to expand this section for animated samples of editing a Suplex FileStore.</summary>
-<p align="center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/FimK9o6e7l0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</p></details>
+- Example of editing a Suplex FileStore.
+
+[![Editing a Suplex FileStore](https://img.youtube.com/vi/FimK9o6e7l0/0.jpg)](https://www.youtube.com/watch?v=FimK9o6e7l0)
 
 #### 2. Use the Suplex FileStore in an App
 
