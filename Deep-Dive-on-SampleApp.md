@@ -32,7 +32,7 @@ This sample assumes you're familiar with C#, YAML, using the Suplex WPF UI, and 
 
 An important feature of the SampleApp is its ability to dynamically reload security information and automatically refresh the dialog accordingly.  The allows you to edit security from the Suplex WPF UI and observe behavioural changes without restarting the app.  To try this out, open the sample.splx file with the Suplex WPF UI (while the SampleApp is still running) and make some changes.  You'll see the SampleApp reload the file whenever you save your changes, and the dialog will update accordingly.
 
-![Using the Suplex Sample App](https://suplex.readthedocs.io/en/latest/img/usingSampleApp.gif "Using the Suplex Sample App")
+![Using the Suplex Sample App](https://github.com/SuplexProject/Suplex.Docs/blob/master/docs/img/usingSampleApp.gif "Using the Suplex Sample App")
 
 ## Code Review
 
