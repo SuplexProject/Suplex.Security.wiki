@@ -1,5 +1,3 @@
-# Deep Dive on the SampleApp
-
 This document describes the QuickStart SampleApp in detail, including code, the Suplex admin UI, and how to manipulate values for testing different security scenarios.  The code and executables described within can be found at the locations below:
 
 - <a href="https://github.com/SuplexProject/Suplex.UI.Wpf/releases" target="_blank">Suplex WPF UI</a> for editing Suplex FileStore files
